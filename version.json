@@ -1,7 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "3.1",
-  "bytes": 59308458,
-  "sha256": "d4952534df588d199f38bb166971fb5b4f2d0f1d498d6a615d2ab3e195e219b8",
-  "notes": "Check your daily spending guide, see which budgets are getting tight and match scanned receipts to existing payments. This first public edition includes update checks in Settings and a reminder option."
+  "versionCode": 6,
+  "versionName": "3.2",
+  "bytes": 59341348,
+  "sha256": "65032d52a054b4fd7577a9ba2a3b8d126c8b9784099edf1158c9b41f7dbbc86a",
+  "notes": "Get update alerts even when Pocketbook is closed. See what changed after each update, explore version history and join invited beta tests. Required releases are clearly marked.",
+  "minimumVersionCode": 0,
+  "betaInviteSha256": "d749df1b03911a85fb39a5005d2b074c312962bd8d8519593248376cd7a0f4a5"
 }
