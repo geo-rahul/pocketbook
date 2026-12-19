@@ -19,25 +19,25 @@
 <div class="copy">
 <div class="tag"><span></span>Free for Android</div>
 <h1>Know what you <br>can <em>spend today.</em></h1>
-<p>Track expenses, scan receipts and set budgets. Pocketbook accounts for bills and loan payments to show what’s left to spend each day.</p>
+<p>Track expenses, scan receipts and plan for payday. See what’s left after bills, subscriptions and loan payments, or ask Pocketbook where your money went.</p>
 <div class="actions">
-<a class="button" href="https://github.com/geo-rahul/pocketbook/releases/download/v3.3/Pocketbook.apk">
+<a class="button" href="https://github.com/geo-rahul/pocketbook/releases/download/v4.0/Pocketbook.apk">
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
 Download for Android</a>
 <a href="#install" class="scan" id="scan"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2h6v6H2zM14 2h6v6h-6zM2 14h6v6H2zM13 13h3v3h-3zM20 12v5M12 20h5M19 20h2"/></svg>Scan QR</a>
 </div>
-<small>Version 3.3 &nbsp;·&nbsp; 60.1 MB APK &nbsp;·&nbsp; Android 8.0+</small>
+<small>Version 4.0 &nbsp;·&nbsp; 61.5 MB APK &nbsp;·&nbsp; Android 8.0+</small>
 <a class="explore" href="#features">Explore the feature guide <span aria-hidden="true">↓</span></a>
 </div>
 <div class="preview">
 <div class="stage">
 <div class="orbit"></div>
-<div class="phone"><img id="screen" src="overview.png" width="414" height="930" alt="Today's guide and weekly spending in Pocketbook with sample data"></div>
+<div class="phone"><img id="screen" src="overview.png" width="414" height="930" alt="Today's guide and Money planner in Pocketbook with sample data"></div>
 <img src="wallet.webp" alt="" class="float wallet">
 <img src="groceries.webp" alt="" class="float bag">
 </div>
 <div class="switch" aria-label="App previews" role="group">
-<button aria-pressed="true" data-image="overview" data-caption="Daily spending guide and weekly chart">Home</button>
+<button aria-pressed="true" data-image="overview" data-caption="Daily spending guide and Money planner">Home</button>
 <button aria-pressed="false" data-image="entry" data-caption="Recording a grocery purchase">Quick entry</button>
 <button aria-pressed="false" data-image="insights" data-caption="Spending by category">Insights</button>
 </div>
@@ -95,7 +95,7 @@ Download for Android</a>
   <summary>Interactive seven-day chart</summary>
   <p class="route">Home → Last 7 days</p>
   <p>Tap a bar or date to see that day’s expenses and other activity. The dotted line shows average daily spending, including zero-spend days. The comparison uses the previous seven days and stays blank when that week had no spending.</p>
-  <a class="example" href="overview.png" data-caption="Weekly spending chart">View example<span aria-hidden="true"> ↗</span></a>
+  <a class="example" href="guide/weekly.png" data-caption="Weekly spending chart">View example<span aria-hidden="true"> ↗</span></a>
 </details>
 <details>
   <summary>Home layout and hidden amounts</summary>
@@ -108,6 +108,57 @@ Download for Android</a>
   <p class="route">Settings → Explore with sample data</p>
   <p>Practise recording a purchase, review a sample receipt or try the planner before adding your own records. Tap Exit demo to return to your ledger. Changes in the demo are temporary.</p>
   <a class="example" href="guide/activity.webp" data-caption="Sample activity">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="planning" class="topic">
+<h3>Planning &amp; automation</h3>
+<details>
+  <summary>Smart capture for INR payments</summary>
+  <p class="route">Home → Inbox → Settings</p>
+  <p>Choose supported payment apps, switch on capture and grant Android notification access. Open the inbox to check the merchant, amount, category and account. Match duplicates or record a separate transaction. You can opt into a spending limit for a trusted merchant, review auto-saved entries in History or undo an entry. Recognition depends on the alert format.</p>
+  <a class="example" href="guide/capture.png" data-caption="Smart capture for INR payments">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Ask Pocketbook</summary>
+  <p class="route">Home → Ask Pocketbook</p>
+  <p>Ask “How much did I spend on food?” and follow up with “What about last month?” Open the supporting entries, pin a question or enable local question history. Try voice input or optional Gemini Nano on compatible phones. You can preview a summary before sharing it yourself.</p>
+  <a class="example" href="guide/assistant.png" data-caption="Ask Pocketbook">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Salary and payday planner</summary>
+  <p class="route">Home → Payday</p>
+  <p>Add an income schedule, choose your primary salary and check the daily guide until payday. The guide accounts for scheduled payments and a buffer. Try a delay, adjust your salary split or review income trends. You can use the payday guide on Home and Quick add. Estimates and allocations do not move money.</p>
+  <a class="example" href="guide/payday.png" data-caption="Salary and payday planner">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Subscriptions and trials</summary>
+  <p class="route">Home → Plans</p>
+  <p>Track plans and trial dates, set reminders and see what is due in the next 30 days. Tap the total to switch between monthly and annual costs. Review recurring payment suggestions, split shared costs and compare prices. Pausing or cancelling in Pocketbook only changes your records. Contact the provider to change billing.</p>
+  <a class="example" href="guide/subscriptions.png" data-caption="Subscriptions and trials">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Financial health</summary>
+  <p class="route">Home → Health</p>
+  <p>Review the indicators behind your planning score, including savings, loan payments, subscriptions, budget use and emergency reserves. Choose a savings goal to track your emergency fund. The score uses your recorded figures and example targets. It is separate from any credit score.</p>
+  <a class="example" href="guide/health.png" data-caption="Financial health">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Monthly reports and calendar</summary>
+  <p class="route">Home → Reports</p>
+  <p>Switch months to compare spending, then tap a day in the calendar to review its entries. Check category changes, export a PDF or Excel report or preview a summary before sharing. Turn on a reminder for the next report.</p>
+  <a class="example" href="guide/reports.png" data-caption="Monthly reports and calendar">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Wishlist and affordability</summary>
+  <p class="route">Home → Wishlist</p>
+  <p>Enter a price and compare cash with an estimated EMI. Review the impact of the first payment against your budget and 30-day cash flow, set a target date and connect a savings goal. The estimate excludes fees and future daily spending.</p>
+  <a class="example" href="guide/wishlist.png" data-caption="Wishlist and affordability">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Android home screen widgets</summary>
+  <p class="route">Home → Money planner → Home screen widgets</p>
+  <p>Choose Today, Monthly budget, Next payments or Quick add. Add the widget directly on supported launchers or long press your Android home screen and choose Widgets. Amounts start hidden. If you enable them, anyone who can see the launcher can read them. App lock keeps details hidden.</p>
+  <a class="example" href="guide/widgets.png" data-caption="Android home screen widgets">View example<span aria-hidden="true"> ↗</span></a>
 </details>
 </section>
 <section id="transactions" class="topic">
@@ -438,7 +489,7 @@ Download for Android</a>
 <div class="tag">Getting started</div>
 <h2>Install Pocketbook</h2>
 <ol>
-<li><strong>Download the APK on your phone</strong><p>On Android, <a href="https://github.com/geo-rahul/pocketbook/releases/download/v3.3/Pocketbook.apk">download Pocketbook 3.3</a>. On a computer, scan the QR code with your phone first.</p></li>
+<li><strong>Download the APK on your phone</strong><p>On Android, <a href="https://github.com/geo-rahul/pocketbook/releases/download/v4.0/Pocketbook.apk">download Pocketbook 4.0</a>. On a computer, scan the QR code with your phone first.</p></li>
 <li><strong>Open Pocketbook.apk</strong><p>If Android asks for permission, check that the download came from geo-rahul/pocketbook on GitHub. You can allow installs from your browser in Settings and turn that permission off afterward.</p></li>
 <li><strong>Tap Install, then Open</strong><p>Set your first budget or try the sample ledger. No account required.</p></li>
 </ol>
@@ -447,15 +498,25 @@ Download for Android</a>
 </div>
 </section>
 <section id="release" class="wrap info">
-<div class="tag">Version 3.3</div>
+<div class="tag">Version 4.0</div>
 <h2>What’s new</h2>
-<p>Personalise expense categories and Quick add shortcuts with 72 icons and 48 illustrations. Search by name or keyword, change colours and choose whether a shortcut follows its category’s artwork. All 120 designs work offline.</p>
+<p style="white-space:pre-line">Open Money planner to try eight new tools.
+
+• Review supported INR payment alerts with opt-in Smart capture. Check for duplicates before saving.
+• Ask Pocketbook about recorded spending, bills and savings. Core questions work offline. Voice and optional Gemini Nano support depend on your device.
+• Plan for payday with income schedules, a buffer, salary splits and a daily guide.
+• Track subscriptions, trial dates, renewal costs and shared plans.
+• Explore your financial health indicators, monthly reports and spending calendar.
+• Compare cash and EMI estimates for wishlist items.
+• Add Android home screen widgets for Today, budgets, upcoming payments and Quick add. Launcher amounts are hidden by default.
+
+Existing ledgers stay on your phone. Update over the current installation.</p>
 <details><summary>How do updates work?</summary><p>On 3.1, open Pocketbook and choose Settings → App updates → Check for updates. From 3.2 onwards, turn on automatic checks and allow background notifications in App updates to hear about releases while Pocketbook is closed. Android schedules checks about every six hours when online. Battery settings may delay them. After a force stop, open the app again. You can also check manually or turn automatic checks off. Choose Download update, then Install update. Android may ask you to allow installs from Pocketbook. You can also download a newer APK here and tap Update. Keep the existing public app installed so your ledger stays in place.</p></details>
 <details><summary>What changes with a required update?</summary><p>Most updates are optional. When a required fix applies to your installed version, Pocketbook 3.2 and later will pause edits until you install the fix. You can still read, export and back up your records. Android asks you before installation.</p></details>
 <details><summary>How can I try beta releases?</summary><p>In version 3.2 or later, use Settings → App updates → Join beta with an invitation code. Back up your records before testing. Leaving the beta stops previews. You’ll get the next stable version with a higher version code. Beta downloads are public on GitHub.</p></details>
 <details><summary>Moving from the early test app?</summary><p>The public edition installs separately. In your original app, use Settings → Security &amp; backup → Backup to make an encrypted .pbk file. In the public edition, choose Restore, verify the counts and confirm. Restore replaces the destination ledger. Keep the original until you have checked your transactions, balances and receipts. A CSV is not a full backup.</p></details>
-<details id="privacy"><summary>Where is my financial data stored?</summary><p>Expenses, budgets and saved scans stay on your device. The expense tracker works offline. Update checks request a public version file from GitHub Pages and downloads come from GitHub Releases. GitHub receives standard connection information such as your IP address. The updater sends no ledger data. Receipt text recognition runs on your device using ML Kit. <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit diagnostics</a> may include device and performance information.</p><p>Use Security &amp; backup to keep an encrypted copy. Uninstalling or clearing app data deletes the local ledger.</p></details>
-<details><summary>Verify the download</summary><p>Android package</p><code>com.pocketbook.money.android</code><p>APK SHA-256</p><code>8ad0f28b26beb213819ea71f1c2e667757eb9fac7b22f3e90fa22f9e1e664643</code><p>Signing certificate SHA-256</p><code>85408351c84f1c3ada6063ebddd3bd502764ea961b170ab29a50877d474d59f6</code><p><a href="https://github.com/geo-rahul/pocketbook/releases/tag/v3.3">Open this release on GitHub ↗</a></p></details>
+<details id="privacy"><summary>Where is my financial data stored?</summary><p>Expenses, budgets and saved scans stay on your device. The expense tracker works offline. Update checks request a public version file from GitHub Pages and downloads come from GitHub Releases. GitHub receives standard connection information such as your IP address. The updater sends no ledger data. Receipt text recognition runs on your device using ML Kit. <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit diagnostics</a> may include device and performance information.</p><p>Smart capture is off by default. Android notification access can expose all your notifications. Pocketbook checks the app first and parses selected payment alerts locally. It saves extracted fields instead of the alert text. Revoke access in Android settings at any time. Capture history and assistant questions stay outside your ledger backup.</p><p>Ask Pocketbook calculates answers on your device. Voice requires microphone access and an on-device recognizer. Optional Gemini Nano can classify questions on supported devices and may require a model download. Sharing a preview or exporting a file sends the chosen information to the destination you select.</p><p>Use Security &amp; backup to keep an encrypted copy. Uninstalling or clearing app data deletes the local ledger.</p></details>
+<details><summary>Verify the download</summary><p>Android package</p><code>com.pocketbook.money.android</code><p>APK SHA-256</p><code>a927719f3bbd170b795e1cffab9d268e7136a0d367a911709f1bba61f23c43e6</code><p>Signing certificate SHA-256</p><code>85408351c84f1c3ada6063ebddd3bd502764ea961b170ab29a50877d474d59f6</code><p><a href="https://github.com/geo-rahul/pocketbook/releases/tag/v4.0">Open this release on GitHub ↗</a></p></details>
 </section>
 </main>
 <footer class="wrap"><span>Pocketbook for Android</span><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="https://github.com/geo-rahul/pocketbook/releases">Release history ↗</a></footer>

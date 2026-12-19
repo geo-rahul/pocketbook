@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "3.3",
-  "bytes": 60096779,
-  "sha256": "8ad0f28b26beb213819ea71f1c2e667757eb9fac7b22f3e90fa22f9e1e664643",
-  "notes": "Personalise expense categories and Quick add shortcuts with 72 icons and 48 illustrations. Search by name or keyword, change colours and choose whether a shortcut follows its category’s artwork. All 120 designs work offline.",
+  "versionCode": 8,
+  "versionName": "4.0",
+  "bytes": 61543448,
+  "sha256": "a927719f3bbd170b795e1cffab9d268e7136a0d367a911709f1bba61f23c43e6",
+  "notes": "Open Money planner to try eight new tools.\n\n• Review supported INR payment alerts with opt-in Smart capture. Check for duplicates before saving.\n• Ask Pocketbook about recorded spending, bills and savings. Core questions work offline. Voice and optional Gemini Nano support depend on your device.\n• Plan for payday with income schedules, a buffer, salary splits and a daily guide.\n• Track subscriptions, trial dates, renewal costs and shared plans.\n• Explore your financial health indicators, monthly reports and spending calendar.\n• Compare cash and EMI estimates for wishlist items.\n• Add Android home screen widgets for Today, budgets, upcoming payments and Quick add. Launcher amounts are hidden by default.\n\nExisting ledgers stay on your phone. Update over the current installation.",
   "minimumVersionCode": 0,
   "betaInviteSha256": "d749df1b03911a85fb39a5005d2b074c312962bd8d8519593248376cd7a0f4a5"
 }
