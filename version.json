@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "4.0",
+  "versionCode": 9,
+  "versionName": "4.0.1",
   "bytes": 61543448,
-  "sha256": "a927719f3bbd170b795e1cffab9d268e7136a0d367a911709f1bba61f23c43e6",
-  "notes": "Open Money planner to try eight new tools.\n\n• Review supported INR payment alerts with opt-in Smart capture. Check for duplicates before saving.\n• Ask Pocketbook about recorded spending, bills and savings. Core questions work offline. Voice and optional Gemini Nano support depend on your device.\n• Plan for payday with income schedules, a buffer, salary splits and a daily guide.\n• Track subscriptions, trial dates, renewal costs and shared plans.\n• Explore your financial health indicators, monthly reports and spending calendar.\n• Compare cash and EMI estimates for wishlist items.\n• Add Android home screen widgets for Today, budgets, upcoming payments and Quick add. Launcher amounts are hidden by default.\n\nExisting ledgers stay on your phone. Update over the current installation.",
+  "sha256": "20d96020a86198064703bcac3fa35a76fecf95848f68bbaf0a7f852be6309f32",
+  "notes": "Updates from 3.3 and 4.0 no longer request access to other apps’ notifications. This addresses the Google Play Protect installation block reported for 4.0.\n\nIn Home → Inbox, paste one completed INR payment and review the draft before saving. Automatic capture and merchant auto-save have been removed. Pocketbook’s own reminders and update notifications still work.\n\nInstall over your existing app to keep your ledger. Keep Play Protect enabled.",
   "minimumVersionCode": 0,
   "betaInviteSha256": "d749df1b03911a85fb39a5005d2b074c312962bd8d8519593248376cd7a0f4a5"
 }
