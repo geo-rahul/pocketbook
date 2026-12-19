@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Download Pocketbook for Android. Track expenses, plan budgets and see what you can spend today. No account required.">
+<meta name="description" content="Explore Pocketbook for Android. Track expenses, scan receipts, set budgets, plan bills, manage EMIs and split costs. See app screens and download the free APK.">
 <link rel="icon" href="icon.svg">
 <title>Pocketbook for Android · Expense tracker and budget planner</title>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?guide=1">
 </head>
 <body>
 <header class="wrap">
 <a class="brand" href="./"><img alt="" width="40" height="40" src="icon.svg">Pocketbook</a>
-<nav><a href="#install">How to install</a><a href="#release">What’s new</a><a href="#privacy">Privacy</a></nav>
+<nav aria-label="Main"><a href="#features">Features</a><a href="#install"><span>How to </span>install</a><a href="#release">What’s new</a><a href="#privacy">Privacy</a></nav>
 </header>
 <main>
 <section class="hero wrap">
 <div class="copy">
 <div class="tag"><span></span>Free for Android</div>
 <h1>Know what you <br>can <em>spend today.</em></h1>
-<p>Track expenses, set budgets and see what’s left after bills. Pocketbook turns your monthly plan into a daily spending guide.</p>
+<p>Track expenses, scan receipts and set budgets. Pocketbook accounts for bills and loan payments to show what’s left to spend each day.</p>
 <div class="actions">
 <a class="button" href="https://github.com/geo-rahul/pocketbook/releases/download/v3.3/Pocketbook.apk">
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
@@ -27,6 +27,7 @@ Download for Android</a>
 <a href="#install" class="scan" id="scan"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2h6v6H2zM14 2h6v6h-6zM2 14h6v6H2zM13 13h3v3h-3zM20 12v5M12 20h5M19 20h2"/></svg>Scan QR</a>
 </div>
 <small>Version 3.3 &nbsp;·&nbsp; 60.1 MB APK &nbsp;·&nbsp; Android 8.0+</small>
+<a class="explore" href="#features">Explore the feature guide <span aria-hidden="true">↓</span></a>
 </div>
 <div class="preview">
 <div class="stage">
@@ -42,13 +43,402 @@ Download for Android</a>
 </div>
 </div>
 </section>
+<section id="features" aria-labelledby="guide-title">
+<div class="wrap">
+<div class="guide-head">
+<div>
+  <div class="tag">Feature guide</div>
+  <h2 id="guide-title">Explore Pocketbook</h2>
+  <p>Pick a topic or search the full guide for steps and sample screens.</p>
+</div>
+<div class="search-box" hidden>
+  <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+  <input id="feature-search" type="search" autocomplete="off" placeholder="Search features, e.g. EMI" aria-label="Search all features">
+</div>
+</div>
+<div class="guide-grid">
+<div class="guide-menu" hidden>
+  <div id="topics" role="group" aria-label="Feature topics"></div>
+  <select id="topic-select" aria-label="Feature topic"></select>
+</div>
+<div class="guide-list">
+  <div class="guide-tools" hidden>
+    <span id="feature-count" role="status"></span>
+    <button id="expand" type="button">Expand all</button>
+  </div>
+  <div id="empty" hidden>
+    <h3>No matching features</h3>
+    <p>Try “bills”, “receipt” or “savings”.</p>
+    <button id="clear" type="button">Clear search</button>
+  </div>
+<section id="dashboard" class="topic">
+<h3>Home &amp; daily guide</h3>
+<details>
+  <summary>Three dashboard views</summary>
+  <p class="route">Home → Today, Accounts or Budget</p>
+  <p>Swipe between your daily guide, account balances and monthly budget. Tap an amount for the breakdown. Tap Money planner for goals, bills, debts and other tools. Use the month arrows or tap the month to jump to another period. For other months, Today becomes a monthly spending summary.</p>
+  <a class="example" href="overview.png" data-caption="Home dashboard">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Daily spending guide</summary>
+  <p class="route">Home → Today → How it’s calculated</p>
+  <p>Start with your monthly budget. Pocketbook subtracts recorded spending and commitments, then divides the remainder by the days left, including today. For example, ₹12,000 after bills with 15 days left gives you about ₹800 a day. The guide stops at zero. Your actual bank balance can differ.</p>
+  <a class="example" href="guide/guide.webp" data-caption="Daily guide calculation">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Bills and loan commitments</summary>
+  <p class="route">Home → Budget → View commitments</p>
+  <p>See how much of the remaining budget is already spoken for. Check the dates and amounts of unpaid bills, loan payments and principal paid this month. Confirm a bill or link its payment in the calendar so the guide can release the amount set aside for it.</p>
+  <a class="example" href="guide/commitments.webp" data-caption="Upcoming commitments">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Interactive seven-day chart</summary>
+  <p class="route">Home → Last 7 days</p>
+  <p>Tap a bar or date to see that day’s expenses and other activity. The dotted line shows average daily spending, including zero-spend days. The comparison uses the previous seven days and stays blank when that week had no spending.</p>
+  <a class="example" href="overview.png" data-caption="Weekly spending chart">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Home layout and hidden amounts</summary>
+  <p class="route">Settings → Home layout</p>
+  <p>Choose a starting view and reorder or hide the weekly chart, upcoming bills, Quick add and recent activity. Pocketbook follows your phone’s light or dark mode. Tap the eye on Home to mask amounts and chart heights when sharing your screen. Forms and exports still show values. Use the app lock to restrict access.</p>
+  <a class="example" href="guide/budget.webp" data-caption="Budget dashboard">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Try a sample ledger</summary>
+  <p class="route">Settings → Explore with sample data</p>
+  <p>Practise recording a purchase, review a sample receipt or try the planner before adding your own records. Tap Exit demo to return to your ledger. Changes in the demo are temporary.</p>
+  <a class="example" href="guide/activity.webp" data-caption="Sample activity">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="transactions" class="topic">
+<h3>Expenses &amp; income</h3>
+<details>
+  <summary>Quick expense and income entry</summary>
+  <p class="route">Tap + → Expense or Income</p>
+  <p>Enter an amount, pick a category, then choose the account, payment method and date. Add a note or attach a receipt. Open the three-dot menu to add amounts together or keep the editor open for multiple entries. If a similar entry appears, check it before saving again. After saving, tap the confirmation to reopen the record or use Undo.</p>
+  <a class="example" href="entry.png" data-caption="Quick expense entry">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Budget preview before saving</summary>
+  <p class="route">Tap + → Expense</p>
+  <p>For a current-month purchase, see how the daily guide would change before you save. Amber marks a selected warning threshold. Red can indicate a limit, a shortfall after bills or spending into reserved savings. Editing an expense replaces its original amount in the preview.</p>
+  <a class="example" href="entry.png" data-caption="Expense preview">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Quick add shortcuts</summary>
+  <p class="route">Home → Quick add → Manage</p>
+  <p>Save a regular purchase such as a morning chai with its amount, account and payment method. Tap the shortcut to review it, or turn on one-tap saving for that shortcut. Long-press to edit. Pocketbook asks for review when amounts are hidden, you’re viewing a different month or a shortcut would dip into reserved savings.</p>
+  <a class="example" href="guide/chai.webp" data-caption="Shortcut editor">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Custom categories and favourites</summary>
+  <p class="route">Settings → Categories</p>
+  <p>Create a category, set its colour and star it to show it first during entry. Renaming a custom category updates existing expenses, limits, schedules and shortcuts. Only unused custom categories can be removed. Built-in names stay fixed.</p>
+  <a class="example" href="guide/commute.webp" data-caption="Custom category">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>72 icons and 48 illustrations</summary>
+  <p class="route">Settings → Categories or Quick add shortcuts → Change</p>
+  <p>Search for chai, fuel, metro or another keyword. Switch between Icons and Images, pick a design and save. A shortcut can use its own artwork or follow its category. Restore the original design and colour on a built-in category at any time. All 120 designs work offline.</p>
+  <a class="example" href="guide/artwork.webp" data-caption="Artwork library">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Activity, search and corrections</summary>
+  <p class="route">Activity → Search activity</p>
+  <p>Search a month by note, category, account or payment method. Filter by expense, income or transfer. Daily totals follow the visible expenses. Open a regular entry to edit or delete it. For linked payments, use the available undo or unlink action. Reverse loan repayments newest first.</p>
+  <a class="example" href="guide/activity.webp" data-caption="Activity filters">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="receipts" class="topic">
+<h3>Receipts &amp; imports</h3>
+<details>
+  <summary>Scan a receipt offline</summary>
+  <p class="route">Home → Scan</p>
+  <p>Take a photo or choose one from your gallery. On-device text recognition (OCR) reads Latin-script receipts and suggests the merchant, date, line items and total. Check the suggestions and payment account before saving, especially on faded receipts or uneven columns.</p>
+  <a class="example" href="guide/scan.webp" data-caption="Receipt scanner">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Items, discounts and GST</summary>
+  <p class="route">Review expense → Review items &amp; tax</p>
+  <p>Correct item names and amounts, add missing items, enter a discount or GST and mark whether tax is included. When the items match the total, assign categories by item. Pocketbook distributes discounts and tax across the lines and records one payment. You can also split a receipt equally with a group.</p>
+  <a class="example" href="guide/receipt.webp" data-caption="Itemised receipt">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Match an existing purchase</summary>
+  <p class="route">Review expense → Compare entries</p>
+  <p>A matching date and amount can mean you already logged the purchase. Compare the records, zoom in on the receipt and attach it to the correct payment without adding another expense. Confirm a separate purchase only when both payments really happened.</p>
+  <a class="example" href="guide/match.webp" data-caption="Receipt matching">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Receipt history and attachments</summary>
+  <p class="route">Activity → ••• → Receipts</p>
+  <p>Find a receipt by merchant, item, category, date or amount. Turn off Keep receipt image if you only need the reviewed details. Saved scans are copied to private storage. A photo you attach manually may need the original file and continuing permission to open it.</p>
+  <a class="example" href="guide/receipt.webp" data-caption="Receipt details">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>CSV statement import</summary>
+  <p class="route">Activity → ••• → Import transactions → CSV</p>
+  <p>Choose a destination account and a UTF-8 CSV up to 4 MB and 2,000 records. Include Date and Description with either Debit and Credit or a signed Amount. Positive amounts count as income. Use dates like 19/12/2026 or 2026-12-19. Convert PDF statements to CSV before importing.</p>
+  <a class="example" href="guide/import.webp" data-caption="CSV import">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>UPI screenshots and messages</summary>
+  <p class="route">Activity → ••• → Import transactions → UPI</p>
+  <p>Select a payment screenshot or paste completed payment messages, one per line. Include the date, amount and whether you paid or received it. Correct the recognised text before importing. Pocketbook has no access to your SMS inbox or bank account.</p>
+  <a class="example" href="guide/import.webp" data-caption="CSV and UPI options">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Review duplicates and transfers</summary>
+  <p class="route">Import transactions → Review</p>
+  <p>Check flagged matches and skipped rows. Correct categories and payment directions, and keep only one side of a transfer between your accounts. After importing, link any scheduled payments in the bill calendar so the same bill is counted once.</p>
+  <a class="example" href="guide/activity.webp" data-caption="Imported entries in Activity">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="budgets" class="topic">
+<h3>Budgets &amp; savings</h3>
+<details>
+  <summary>Monthly budgets and category limits</summary>
+  <p class="route">Budgets → Set budget</p>
+  <p>Choose a month, set its spending plan and add limits for categories like dining and travel. The bar separates spending, commitments and what remains available. Categories with limits are sorted by the percentage used. Tap one to adjust its limit.</p>
+  <a class="example" href="guide/limits.webp" data-caption="Budgets and limits">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Budget threshold alerts</summary>
+  <p class="route">Settings → Budget alerts</p>
+  <p>Choose 75%, 90% or 100% alerts for monthly and category limits. A saved transaction that crosses an enabled threshold can trigger a notification. Allow notifications when Android asks. The Budgets screen also marks categories as near their limit from 85%, independently of your notification choices.</p>
+  <a class="example" href="guide/limits.webp" data-caption="Near-limit warning">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Budget rollover</summary>
+  <p class="route">Budgets → Budget rollover</p>
+  <p>Turn on carry-forward for individual limits. Unused positive amounts roll into the next month. Set each month’s base limit separately. Changes to earlier expenses update later balances, and switching rollover off removes the calculated carry.</p>
+  <a class="example" href="guide/limits.webp" data-caption="Budget rollover control">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Savings goals and progress</summary>
+  <p class="route">Home → Goals → New goal</p>
+  <p>Name your target, choose a linked account and optionally add a deadline, priority and reminders. See what remains, your suggested monthly amount, estimated finish at your current pace and contribution history. Turn on Show on Home to keep a goal in view.</p>
+  <a class="example" href="guide/goals.webp" data-caption="Savings goals">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Manual and automatic saving</summary>
+  <p class="route">Savings goals → Choose a goal → Edit goal</p>
+  <p>Set money aside yourself, schedule a monthly amount or reserve a percentage of new income. Contributions use available funds in the linked account. Pause or release savings when plans change, and release funds before archiving. These are internal reservations. No money leaves your bank.</p>
+  <a class="example" href="guide/goal.webp" data-caption="Goal progress and controls">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="accounts" class="topic">
+<h3>Accounts &amp; cards</h3>
+<details>
+  <summary>Bank, cash and wallet balances</summary>
+  <p class="route">Settings → Accounts and transfers → Add account</p>
+  <p>Enter a starting balance and choose a default account for expenses. Select which accounts feed the dashboard total, set a low-balance alert and archive eligible unused accounts. Open an account to see its history, money reserved for goals and available balance. Balances include backdated and future entries.</p>
+  <a class="example" href="guide/balances.webp" data-caption="Account balances">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Credit cards and estimated dues</summary>
+  <p class="route">Accounts and transfers → Add account → Credit card</p>
+  <p>Enter the opening amount owed, credit limit, statement day and due day. See your available credit and percentage used. Purchases count as spending once. The calendar estimates the next payment from recorded balances and dates. Check the card statement for the exact amount due.</p>
+  <a class="example" href="guide/balances.webp" data-caption="Card dues and net balance">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Transfers and card payments</summary>
+  <p class="route">Accounts and transfers → Select an account → Transfer</p>
+  <p>Record a cash withdrawal, wallet top-up or credit card payment. Choose the source and destination, enter the amount and review both balances before saving. Transfers stay out of income and spending totals. Pocketbook records the movement without sending funds.</p>
+  <a class="example" href="guide/transfer.webp" data-caption="Transfer preview">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Currency settings</summary>
+  <p class="route">Settings → Currency</p>
+  <p>Choose INR, USD, EUR, GBP, AED, CAD, AUD or SGD for your ledger. Set it before adding entries or importing a statement. Changing the currency changes labels across all records and leaves the numerical amounts unchanged.</p>
+  <a class="example" href="guide/balances.webp" data-caption="Balances in the selected currency">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>CSV exports and account statements</summary>
+  <p class="route">Settings → Export transactions as CSV</p>
+  <p>Export all months for a spreadsheet, or open an account and choose Export statement for its history alone. Store exported files privately. To restore a ledger with settings and attachments, use an encrypted Pocketbook backup.</p>
+  <a class="example" href="guide/activity.webp" data-caption="Transaction history">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="bills" class="topic">
+<h3>Bills &amp; reminders</h3>
+<details>
+  <summary>Bill calendar and list</summary>
+  <p class="route">Home → Bills</p>
+  <p>See upcoming and overdue bills, expected income, repayments, EMIs and estimated card dues together. Tap a date to narrow the list, tap again to clear it or use search and filters. Year summary totals scheduled bills and income.</p>
+  <a class="example" href="guide/calendar.webp" data-caption="Bill calendar">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Recurring expenses and income</summary>
+  <p class="route">Bill calendar → New bill or income</p>
+  <p>Add a one-off bill or repeat it weekly, monthly, quarterly, half-yearly, yearly or every few months. Choose the account and first due date. Edit one occurrence or the whole series. Deleting a schedule leaves past transactions in place.</p>
+  <a class="example" href="guide/calendar.webp" data-caption="Recurring schedules">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Partial payments and matching</summary>
+  <p class="route">Bill calendar → Select a bill</p>
+  <p>Confirm the full amount or pay in parts. If you already entered a payment, link the existing transaction instead of logging it again. Review the payment history, skip one date or restore a skipped occurrence.</p>
+  <a class="example" href="guide/calendar.webp" data-caption="Payment dates">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Variable bills and subscriptions</summary>
+  <p class="route">New schedule → Variable amount</p>
+  <p>For a changing bill such as electricity, Pocketbook estimates the next amount from up to three paid occurrences. Edit that date when the bill arrives. Enable Subscription price alerts to see increases over the previous amount in the bill details.</p>
+  <a class="example" href="guide/calendar.webp" data-caption="Scheduled bills">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Reminders and snoozing</summary>
+  <p class="route">Settings → Budget alerts</p>
+  <p>Allow Android notifications, then enable reminders on individual schedules, goals or loans. Pocketbook checks overdue items and payments due in the next three days. Snooze a payment reminder from its details. Android can delay background checks, so the calendar stays available for manual review.</p>
+  <a class="example" href="guide/calendar.webp" data-caption="Upcoming and overdue payments">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Automatic entries</summary>
+  <p class="route">New schedule → Auto-record fixed amount</p>
+  <p>For fixed bills or income, switch on automatic recording from the due date. Loans have a separate auto-record option for EMIs. These options add local records only. Check pending items if available funds are low, a payment is partial or a similar entry already exists.</p>
+  <a class="example" href="guide/commitments.webp" data-caption="Scheduled commitments">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="loans" class="topic">
+<h3>Debts, EMIs &amp; splits</h3>
+<details>
+  <summary>Money lent and borrowed</summary>
+  <p class="route">Home → Debts → New debt</p>
+  <p>Choose a contact or enter a name. Record an IOU with one instalment and zero interest, or set up a longer schedule. If an earlier loan is already reflected in your balance, select Already in my balance. Otherwise, record or link the opening payment. See what you owe and what others owe you separately.</p>
+  <a class="example" href="guide/debts.webp" data-caption="Personal debt balances">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Repayments, waivers and reminders</summary>
+  <p class="route">Debt tracker → Choose a person</p>
+  <p>Log a partial repayment, settle the outstanding amount or record a waiver with no cash movement. Link an existing payment when appropriate. Check history, attach a document or preview a reminder and choose where to share it.</p>
+  <a class="example" href="guide/debts.webp" data-caption="Debts and settlements">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>EMI tracker and repayment schedule</summary>
+  <p class="route">Home → EMIs → Add loan</p>
+  <p>Track reducing-balance, flat-rate or no-cost instalments. Include prior payments, a processing fee or a custom EMI. See the next due date, principal left and interest remaining. Principal changes balances and net worth. Only interest and charges count as spending. Record repayments, late fees or penalties, attach a document and view the payment history.</p>
+  <a class="example" href="guide/emi.webp" data-caption="EMI tracker">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>EMI calculator and offer comparison</summary>
+  <p class="route">EMI tracker → EMI calculator &amp; comparison</p>
+  <p>Enter the amount borrowed, annual rate and term. Compare two offers by changing the interest model, rate or number of months. Review monthly instalments, estimated total interest and the repayment schedule. Lender fees and rounding can change actual amounts.</p>
+  <a class="example" href="guide/emi.webp" data-caption="EMI calculator shortcut">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Prepayments and floating rates</summary>
+  <p class="route">EMI tracker → Choose a loan</p>
+  <p>Compare a shorter term with a lower EMI after a partial prepayment on an eligible loan. Include fees, or enter lender-provided accrued interest for a full payoff. On a reducing loan, update the floating rate from the next untouched instalment. Export the schedule and payments to PDF or Excel.</p>
+  <a class="example" href="guide/emi.webp" data-caption="Active and closed loans">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Shared expenses and settlements</summary>
+  <p class="route">Home → Split → New group</p>
+  <p>Add people by name and record who paid. Divide the cost equally, by exact amounts or by percentage. Only your share counts towards your spending. Use Settle up to record money received or paid to each person. Other group members do not need an account.</p>
+  <a class="example" href="guide/split.webp" data-caption="Split expenses">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="insights" class="topic">
+<h3>Insights &amp; forecasts</h3>
+<details>
+  <summary>Spending by category</summary>
+  <p class="route">Insights</p>
+  <p>See your total spending for the selected month and each category’s share. The largest category comes first, with amounts, percentages and bars to help you spot what drove the total.</p>
+  <a class="example" href="insights.png" data-caption="Spending breakdown">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Monthly comparisons</summary>
+  <p class="route">Insights → Compare</p>
+  <p>Tap a bar in the six-month chart to check its dates and spending. Compare the current month with the same days of the previous month, review changes by category and jump to the relevant budget limit.</p>
+  <a class="example" href="guide/compare.webp" data-caption="Spending comparisons">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Unusual purchases</summary>
+  <p class="route">Insights → Compare → Unusual expenses</p>
+  <p>Pocketbook highlights purchases at least twice the category’s median when it has three or more previous purchases in that category across the preceding three months. Review the flagged entries in context.</p>
+  <a class="example" href="guide/compare.webp" data-caption="Spending insights">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>7, 30 and 90-day cash-flow forecast</summary>
+  <p class="route">Insights → Forecast</p>
+  <p>See projected balances after planned payments and savings. Tap the line or use the date arrows to inspect the lowest point, upcoming movements and any projected shortfall. Try extra daily spending, or turn expected income and repayments on or off.</p>
+  <a class="example" href="guide/forecast.webp" data-caption="Cash-flow forecast">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>What the forecast includes</summary>
+  <p class="route">Cash-flow forecast → What’s included?</p>
+  <p>The estimate starts with included bank, cash and wallet balances after savings. It uses known dues, future entries and planned monthly savings, treating overdue amounts as due today. It cannot anticipate unrecorded purchases, unknown card statements or future percentage-based savings.</p>
+  <a class="example" href="guide/forecast.webp" data-caption="Daily projected balances">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Net worth, assets and liabilities</summary>
+  <p class="route">Money planner → Assets &amp; liabilities</p>
+  <p>Track six months of account balances, outstanding principal, group balances and other holdings. Add a dated value for an asset or liability and update it when the value changes. Reserved savings remain in their account, so they count once.</p>
+  <a class="example" href="guide/worth.webp" data-caption="Net worth history">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+<section id="security" class="topic">
+<h3>Privacy &amp; updates</h3>
+<details>
+  <summary>Offline use and private records</summary>
+  <p class="route">Settings → Security &amp; backup</p>
+  <p>Record expenses and plan offline without a sign-in. Pocketbook stores your ledger on this device. There is no bank connection or automatic cloud sync. Clearing app data or uninstalling removes the local ledger. Back it up first.</p>
+  <a class="example" href="guide/security.webp" data-caption="Security and backup">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Biometrics and device lock</summary>
+  <p class="route">Security &amp; backup → Biometrics or device lock</p>
+  <p>Exit demo to enable Android authentication when you open or return to Pocketbook. Tap Lock now to lock immediately. While enabled, the app hides notification details and blocks screenshots. The live database uses Android private storage without a separate database passphrase.</p>
+  <a class="example" href="guide/security.webp" data-caption="App lock settings">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Encrypted backups</summary>
+  <p class="route">Security &amp; backup → Backup</p>
+  <p>Choose a new file and a unique password of at least 12 characters. Keep Pocketbook open until it confirms the .pbk file was saved. Backups include transactions, settings, budgets, planner records and accessible attachments. Keep the file and password separately. There is no password recovery.</p>
+  <a class="example" href="guide/security.webp" data-caption="Backup controls">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Restore or move to another phone</summary>
+  <p class="route">Security &amp; backup → Restore</p>
+  <p>Back up the destination ledger first. Open a trusted .pbk file, enter its password and check the record counts before confirming. Restore replaces existing records. Verify attachments and set up device lock on the new phone before removing the old copy.</p>
+  <a class="example" href="guide/security.webp" data-caption="Backup and restore options">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Update checks and notifications</summary>
+  <p class="route">Settings → App updates</p>
+  <p>Check for updates manually or allow automatic checks and background notifications. When online, Android schedules checks about every six hours. Review the notes, download the verified APK and confirm installation. Remind me later defers an optional prompt for a day. A required fix can pause edits on affected versions while keeping viewing, export and backup available.</p>
+  <a class="example" href="guide/updates.webp" data-caption="Background update notifications">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+<details>
+  <summary>Release history and beta testing</summary>
+  <p class="route">Settings → App updates → Version history or Join beta</p>
+  <p>Read past release notes offline and see what changed after upgrading. Invited testers can enter a code to receive preview offers. Back up first. Leaving beta stops new previews and keeps the installed version until a newer stable release is available. GitHub downloads are public.</p>
+  <a class="example" href="guide/updates.webp" data-caption="What’s new after upgrading">View example<span aria-hidden="true"> ↗</span></a>
+</details>
+</section>
+
+</div>
+<aside class="guide-preview" hidden>
+  <a id="screen-link" class="example" href="overview.png">
+    <span class="phone"><img id="guide-screen" width="414" height="930" alt="" loading="lazy" src="overview.png"></span>
+    <span class="zoom">Enlarge screen <span aria-hidden="true">↗</span></span>
+  </a>
+  <small>Examples use sample data</small>
+</aside>
+</div>
+<div class="guide-end">
+  <a href="#features">Back to features ↑</a>
+  <a href="#install">Installation guide ↓</a>
+</div>
+</div>
+</section>
 <section class="install" id="install">
 <div class="wrap grid">
 <div>
 <div class="tag">Getting started</div>
 <h2>Install Pocketbook</h2>
 <ol>
-<li><strong>Download the APK on your phone</strong><p>Open this page on Android and tap Download for Android. On a computer, scan the QR code with your phone first.</p></li>
+<li><strong>Download the APK on your phone</strong><p>On Android, <a href="https://github.com/geo-rahul/pocketbook/releases/download/v3.3/Pocketbook.apk">download Pocketbook 3.3</a>. On a computer, scan the QR code with your phone first.</p></li>
 <li><strong>Open Pocketbook.apk</strong><p>If Android asks for permission, check that the download came from geo-rahul/pocketbook on GitHub. You can allow installs from your browser in Settings and turn that permission off afterward.</p></li>
 <li><strong>Tap Install, then Open</strong><p>Set your first budget or try the sample ledger. No account required.</p></li>
 </ol>
@@ -68,7 +458,13 @@ Download for Android</a>
 <details><summary>Verify the download</summary><p>Android package</p><code>com.pocketbook.money.android</code><p>APK SHA-256</p><code>8ad0f28b26beb213819ea71f1c2e667757eb9fac7b22f3e90fa22f9e1e664643</code><p>Signing certificate SHA-256</p><code>85408351c84f1c3ada6063ebddd3bd502764ea961b170ab29a50877d474d59f6</code><p><a href="https://github.com/geo-rahul/pocketbook/releases/tag/v3.3">Open this release on GitHub ↗</a></p></details>
 </section>
 </main>
-<footer class="wrap"><span>Pocketbook for Android</span><a href="https://github.com/geo-rahul/pocketbook/releases">Release history ↗</a></footer>
+<footer class="wrap"><span>Pocketbook for Android</span><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="https://github.com/geo-rahul/pocketbook/releases">Release history ↗</a></footer>
+<dialog id="screen-viewer" aria-labelledby="viewer-title">
+  <div><h2 id="viewer-title">Example screen</h2><form method="dialog"><button aria-label="Close preview">×</button></form></div>
+  <img id="full-screen" alt="">
+  <small>Sample data</small>
+</dialog>
+<script src="guide.js" defer></script>
 <dialog id="qr"><button id="close" aria-label="Close">×</button><h2>Open on Android</h2><p>Scan with your phone’s camera to open the download page.</p><img src="install.png" alt="QR code for the Pocketbook download page" width="230" height="230"></dialog>
 <script>
 const qr=document.getElementById('qr')
@@ -81,6 +477,9 @@ options.forEach(button=>button.onclick=()=>{
  screenImage.src=button.dataset.image+'.png'
  screenImage.alt=button.dataset.caption+' with sample data'
 })
+function showPrivacy(){if(location.hash==='#privacy')document.getElementById('privacy').open=true}
+window.addEventListener('hashchange',showPrivacy)
+showPrivacy()
 document.querySelectorAll('a[href="#privacy"]').forEach(el=>el.onclick=()=>document.getElementById('privacy').open=true)
 </script>
 </body></html>
